@@ -8,4 +8,4 @@ The I'D proof is attached below.
 
 
 This is my profile link below 
-https://github.com/Prateekpiyush/Prateek.wiki.git
+https://www.chess.com/member/medium_td
